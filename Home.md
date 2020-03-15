@@ -6,6 +6,4 @@
 **[Pure 加速](https://cutt.ly/qrUsPGB)**  <br/>
 也是国外的加速器，是目前几个比较稳定中线路维护的还算不错的。  看视频也没有流量限制.
 
-**[Astrill 加速](https://www.astrill.com/a/mqg5et3143i2)**  <br/>
-比较贵，作为备胎吧
 
