@@ -1,6 +1,6 @@
 汇总，努力添加中 ......
 
- **[Nord 加速](http://get.affiliatescn.net/aff_c?offer_id=153&aff_id=35497)**  <br/>
+ **[Nord 加速](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=35497)**  <br/>
 国外的加速器， 名气比较大.  但是最近好像不稳定。
 
 需要fan后才能登陆
