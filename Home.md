@@ -5,7 +5,7 @@
 
 需要fan后才能登陆
 
-**[Express 加速](https://cutt.ly/othBv9Q)**  <br/>
+**[Express 加速](https://cutt.ly/zyi1tvS)**  <br/>
 唯一一个国内有节点的大厂，是所有里面最快的。  <br/>
 可以看看目前别的网友在油管的评测。 
 
