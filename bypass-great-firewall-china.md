@@ -26,4 +26,10 @@ Here we introduce new service for people , who needs Internet to connect outside
 
 ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1651401795/xx-GFW/03_adj4u2.jpg)
 
-![](https://res.cloudinary.com/drvlvxidz/image/upload/v1651403972/xx-GFW/05_iqpbav.jpg)
+
+[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1651404361/xx-GFW/07_xxpgke.jpg">](https://www.patreon.com/kuku95454)
+
+Try out new service.   <br/>
+Payment is by [www.patreon.com](https://www.patreon.com/kuku95454)  <br/>
+which supports credit card and paypal
+anytime it can be cancelled !
