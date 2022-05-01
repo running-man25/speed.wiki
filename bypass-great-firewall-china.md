@@ -17,3 +17,12 @@ Just ask friends currently living in China, you will learn about it.
 The fact is that majorities of traditional ways are already detected and blocked by the firewall.
 
 ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1651401587/xx-GFW/02_mmd0sz.jpg)
+
+# new solution – Rocket into Moon
+
+Fortunately,  even though old ways are gone,  we can always figure out some new way to get around it.
+
+Here we introduce new service for people , who needs Internet to connect outside while travelling in China. 
+
+![](https://res.cloudinary.com/drvlvxidz/image/upload/v1651401795/xx-GFW/03_adj4u2.jpg)
+
