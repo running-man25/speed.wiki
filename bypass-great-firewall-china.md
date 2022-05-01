@@ -31,5 +31,20 @@ Here we introduce new service for people , who needs Internet to connect outside
 
 Try out new service.   <br/>
 Payment is by [www.patreon.com](https://www.patreon.com/kuku95454)  <br/>
-which supports credit card and paypal
+which supports credit card and paypal <br/>
 anytime it can be cancelled !
+
+# How it works
+
+After picking one of tier,   leave an E-Mail  below.  <br/>   
+Note in Email
+**-- patreon username** <br/>
+**-- the chosen tier**<br/>
+
+After confirmation,  you will receive an Email later on,  and new service will be activated  !
+
+
+# Contact
+
+any questions ?  welcome to contact:  <br/>   
+**kuku95454@gmail.com**
