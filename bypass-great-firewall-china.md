@@ -5,3 +5,14 @@ Due to great firewall of China, no matter of travelling there for a couple of we
 **Many websites and communication apps are essentially blocked by the firewall, like Google, Facebook,  Twitter, Youtube,  Whatsup, etc.**
 
 ![](https://res.cloudinary.com/drvlvxidz/image/upload/v1651401400/xx-GFW/01_tgv2b5.jpg)
+
+# How to Bypass the Great Firewall of China
+
+Most of the time,  we see lots of people introducing VPN as a solution.
+But actually VPN does not work anymore for long, long time
+These people doing a bunch of ads on youtube or blogs,  actually has never been to China.  
+Just ask friends currently living in China, you will learn about it.
+
+The fact is that majorities of traditional ways are already detected and blocked by the firewall.
+
+![](https://res.cloudinary.com/drvlvxidz/image/upload/v1651401587/xx-GFW/02_mmd0sz.jpg)
