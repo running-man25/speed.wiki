@@ -37,7 +37,7 @@ anytime it can be cancelled !
 # How it works
 
 After picking one of tier,   leave an E-Mail  below.  <br/>   
-Note in Email
+Note in Email <br/>
 **-- patreon username** <br/>
 **-- the chosen tier**<br/>
 
