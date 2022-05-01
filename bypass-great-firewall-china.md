@@ -9,7 +9,8 @@ Due to great firewall of China, no matter of travelling there for a couple of we
 # How to Bypass the Great Firewall of China
 
 Most of the time,  we see lots of people introducing VPN as a solution.
-But actually VPN does not work anymore for long, long time
+
+**But actually VPN does not work anymore for long, long time.**
 These people doing a bunch of ads on youtube or blogs,  actually has never been to China.  
 Just ask friends currently living in China, you will learn about it.
 
